@@ -1,9 +1,72 @@
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+* {
   margin: 0;
   padding: 0;
+  font: inherit;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --brand-color: #EF5F4C;
+  --background-color: #FFFFFF;
+  --surface-color: #F5F5F5;
+  --skeleton-color: #D9D9D9;
+  --shape-transparency: #FFFFFF 56%;
+
+  --text-color-primary: #313131;
+  --text-color-secondary: #6C6C6C;
+
+  --ff-sans: 'Poppins', system-ui, sans-serif;
+  --fw-bold: 600;
+  --fw-base: 300;
+
+  --fs-sm: 0.75rem;
+  --fs-md: 0.875rem;
+  --fs-base: 1rem;
+  --fs-xl: 2rem;
+
+  --py-base: 1rem;
+  --px-base: 1rem;
+  --py-lg: 2rem;
+  --px-lg: 2rem;
+}
+
+html {
+  font-family: var(--fs-sans);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
-  background-color: black;
+  background-color: var(--surface-color);
+}
+
+h1 {
+  color: var(--text-color-primary);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  line-height: 125%;
+}
+
+img {
+  max-width: 100%;
+  display: inline-block;
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-color-secondary);
+  font-family: var(--ff-sans);
+  font-size: var(--fs-base);
+}
+
+a:hover {
+  color: var(--brand-color);
 }
