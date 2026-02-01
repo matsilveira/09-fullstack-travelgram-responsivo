@@ -37,7 +37,7 @@
 }
 
 html {
-  font-family: var(--fs-sans);
+  font-family: var(--ff-sans);
   scroll-behavior: smooth;
   overflow-x: hidden;
 }
@@ -49,7 +49,7 @@ body {
 h1 {
   color: var(--text-color-primary);
   font-size: var(--fs-xl);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 125%;
 }
 
@@ -67,4 +67,25 @@ a {
 
 a:hover {
   color: var(--brand-color);
+}
+
+p {
+  color: var(--text-color-secondary);
+  font-size: var(--fs-md);
+  margin-top: .5rem;
+  line-height: 170%;
+}
+
+ul {
+  list-style-type: none ;
+}
+
+li {
+  color: var(--text-color-secondary);
+  align-items: center;
+}
+
+li img {
+  width: 1.5rem;
+  height: 1.5rem;
 }

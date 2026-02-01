@@ -1,0 +1,45 @@
+#profile {
+  margin-block: 2rem;
+
+  & .presentation {
+    max-width: 18.5rem;
+
+    & img {
+    width: 7.5rem;
+    height: 7.5rem;
+    }
+  }
+}
+
+@media (width >= 80em) {
+  #profile {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    max-width: 100%;
+    
+    & .presentation {
+      gap: 2rem;
+      max-width: none;
+      
+      & .bio {
+        width: 37rem;
+        display: flex;
+        gap: 2rem;
+        
+        & img {
+          width: 11rem;
+          height: 11rem;
+        }
+
+        & .bio-2 {
+          width: 37rem;
+        }
+        
+      }
+    }
+
+    & .info {
+      width: 17.5rem;
+    }
+  }
+}
