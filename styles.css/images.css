@@ -1,0 +1,9 @@
+#images {
+  margin: 1rem;
+}
+
+@media (width >= 80em) {
+  #images {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

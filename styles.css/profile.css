@@ -1,5 +1,6 @@
 #profile {
-  margin-block: 2rem;
+  background-color: var(--surface-color);
+  
 
   & .presentation {
     max-width: 18.5rem;

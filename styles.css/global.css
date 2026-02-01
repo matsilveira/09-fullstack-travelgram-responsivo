@@ -43,7 +43,7 @@ html {
 }
 
 body {
-  background-color: var(--surface-color);
+  background-color: var(--background-color);
 }
 
 h1 {
